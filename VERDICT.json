@@ -1,0 +1,985 @@
+{
+ "front": 75,
+ "title": "Rotational Raman lines of CO2 in sunlight reflected by Venus",
+ "date": "2026-12-23",
+ "bundle_ready": true,
+ "exit_state": "CERTIFIED_BUNDLE_READY",
+ "bundle_dir": "results/wave8_moonshots_superlatives/75_venus_co2_rotational_raman_comb/bundle_p2",
+ "proposed_tiers": {
+  "C1": "A · E1 · [PHYS]",
+  "C2": "B · E1 · [PHYS]",
+  "C3": "B · E1 · [PHYS]",
+  "C4": "B · E1 · [NULL]",
+  "C5": "B · E1 · [PHYS]"
+ },
+ "main_tier": "A · E1 · [PHYS]",
+ "tier_note": "The scale says: if two classes can be defended, use the lower one and write down what opens the higher one. Class S for C1 is open until Cochran (1981) has been read. Grade E2 needs an adversarial audit by a party other than the author, which has not happened yet.",
+ "not_claimed": [
+  "first detection of Raman scattering on Venus",
+  "a detection or an exclusion of fluorescence",
+  "anything about life"
+ ],
+ "gate_v0": {
+  "state": "PASSED, NOT BLOCKED",
+  "open_point": "The Venus result of Cochran (1981, Adv. Space Res. 1, 143) is unknown to us: the abstract says the search was applied to Venus and does not give the outcome, the paper is behind a paywall, and no later paper that we read states it.",
+  "report": "GATE_V0_REPORT.md"
+ },
+ "claims": [
+  {
+   "id": "C1",
+   "tier": "A · E1 · [PHYS]",
+   "tier_can_rise_to": "S · E2 · [PHYS]",
+   "rises_when": [
+    "class S: Cochran (1981) has been read and shows no CO2 Raman lines on Venus",
+    "grade E2: an adversarial audit by another party is passed"
+   ],
+   "status": "main claim; rule frozen before new spectra were opened; confirmed with a second method",
+   "claim": "Sunlight reflected by Venus carries separate rotational Raman lines of CO2: right spacing, even J only, in three spectrographs, and in none of the lifeless mirrors.",
+   "numbers": [
+    {
+     "what": "ESPRESSO spectra tested",
+     "file": "lines.json",
+     "path": "score/espresso/n",
+     "value": 32
+    },
+    {
+     "what": "ESPRESSO spectra that pass (strict rule)",
+     "file": "lines.json",
+     "path": "score/espresso/strict",
+     "value": 32
+    },
+    {
+     "what": "HARPS spectra tested",
+     "file": "lines.json",
+     "path": "score/harps/n",
+     "value": 53
+    },
+    {
+     "what": "HARPS spectra that pass",
+     "file": "lines.json",
+     "path": "score/harps/strict",
+     "value": 53
+    },
+    {
+     "what": "ESPaDOnS spectra already used, usable",
+     "file": "lines.json",
+     "path": "score/espadons/n",
+     "value": 33
+    },
+    {
+     "what": "of these pass",
+     "file": "lines.json",
+     "path": "score/espadons/strict",
+     "value": 33
+    },
+    {
+     "what": "new ESPaDOnS spectra, usable",
+     "file": "fresh.json",
+     "path": "score/usable",
+     "value": 22
+    },
+    {
+     "what": "new spectra that pass the frozen rule",
+     "file": "fresh.json",
+     "path": "score/L1_pass",
+     "value": 22
+    },
+    {
+     "what": "new spectra that pass the strict rule",
+     "file": "fresh.json",
+     "path": "score/later_strict",
+     "value": 22
+    },
+    {
+     "what": "mirrors (Vesta, Ceres, Ganymede; ESPRESSO)",
+     "file": "lines.json",
+     "path": "score/mirrors",
+     "value": 11
+    },
+    {
+     "what": "mirrors that pass",
+     "file": "lines.json",
+     "path": "score/mirrors_pass",
+     "value": 0
+    },
+    {
+     "what": "Moon spectra (HARPS)",
+     "file": "lines.json",
+     "path": "score/moon",
+     "value": 16
+    },
+    {
+     "what": "Moon spectra that pass",
+     "file": "lines.json",
+     "path": "score/moon_pass",
+     "value": 0
+    },
+    {
+     "what": "Vesta spectra (ESPaDOnS)",
+     "file": "fresh.json",
+     "path": "score/L3_vesta",
+     "value": 10
+    },
+    {
+     "what": "Vesta spectra that pass",
+     "file": "fresh.json",
+     "path": "score/L3_vesta_pass",
+     "value": 0
+    },
+    {
+     "what": "rotational constant, cm-1",
+     "file": "lines.json",
+     "path": "score/B",
+     "value": 0.3903,
+     "digits": 4
+    },
+    {
+     "what": "its spread between five data groups",
+     "file": "lines.json",
+     "path": "score/B_err",
+     "value": 0.0002,
+     "digits": 4
+    },
+    {
+     "what": "median odd-J strength, ESPRESSO, percent",
+     "file": "lines.json",
+     "path": "score/espresso/odd_median",
+     "value": -0.08,
+     "digits": 2
+    },
+    {
+     "what": "median even-J strength, ESPRESSO, percent",
+     "file": "lines.json",
+     "path": "score/espresso/even_median",
+     "value": 2.5,
+     "digits": 2
+    },
+    {
+     "what": "median even-J strength, HARPS, percent",
+     "file": "lines.json",
+     "path": "score/harps/even_median",
+     "value": 3.59,
+     "digits": 2
+    },
+    {
+     "what": "lines recovered without template, ESPRESSO fibre A (of 28)",
+     "file": "free_kernel.json",
+     "path": "sets/ESPRESSO fibre A/lines_above_gap",
+     "value": 28
+    },
+    {
+     "what": "same, fibre B",
+     "file": "free_kernel.json",
+     "path": "sets/ESPRESSO fibre B/lines_above_gap",
+     "value": 28
+    },
+    {
+     "what": "same, HARPS 2009 L",
+     "file": "free_kernel.json",
+     "path": "sets/HARPS 54984 L/lines_above_gap",
+     "value": 27
+    },
+    {
+     "what": "same, HARPS 2009 R",
+     "file": "free_kernel.json",
+     "path": "sets/HARPS 54984 R/lines_above_gap",
+     "value": 28
+    },
+    {
+     "what": "same, HARPS 2011 L",
+     "file": "free_kernel.json",
+     "path": "sets/HARPS 55599 L/lines_above_gap",
+     "value": 27
+    },
+    {
+     "what": "light left in saturated O2 lines, lowest, percent",
+     "file": "free_kernel.json",
+     "path": "oxygen/low",
+     "value": 0.14,
+     "digits": 2
+    },
+    {
+     "what": "same, highest",
+     "file": "free_kernel.json",
+     "path": "oxygen/high",
+     "value": 0.29,
+     "digits": 2
+    },
+    {
+     "what": "second method: ESPRESSO spectra with the CO2 period within 1 percent",
+     "file": "second_method.json",
+     "path": "score/ESPRESSO/peak_within_one_percent",
+     "value": 32
+    },
+    {
+     "what": "HARPS",
+     "file": "second_method.json",
+     "path": "score/HARPS/peak_within_one_percent",
+     "value": 53
+    },
+    {
+     "what": "ESPaDOnS used",
+     "file": "second_method.json",
+     "path": "score/ESPaDOnS used/peak_within_one_percent",
+     "value": 33
+    },
+    {
+     "what": "ESPaDOnS new (of 22)",
+     "file": "second_method.json",
+     "path": "score/ESPaDOnS new/peak_within_one_percent",
+     "value": 21
+    },
+    {
+     "what": "mirrors, ESPRESSO",
+     "file": "second_method.json",
+     "path": "score/mirrors ESPRESSO/peak_within_one_percent",
+     "value": 0
+    },
+    {
+     "what": "mirrors, Moon",
+     "file": "second_method.json",
+     "path": "score/mirrors Moon/peak_within_one_percent",
+     "value": 0
+    },
+    {
+     "what": "mirrors, ESPaDOnS Vesta",
+     "file": "second_method.json",
+     "path": "score/mirrors ESPaDOnS Vesta/peak_within_one_percent",
+     "value": 0
+    },
+    {
+     "what": "mirrors with the same limit on signal as Venus",
+     "file": "cross_checks.json",
+     "path": "mirrors_with_equal_cuts/total",
+     "value": 29
+    },
+    {
+     "what": "of these pass",
+     "file": "cross_checks.json",
+     "path": "mirrors_with_equal_cuts/passed",
+     "value": 0
+    },
+    {
+     "what": "largest false strength from 15 defects, percent",
+     "file": "second_method.json",
+     "path": "artefact_largest_percent",
+     "value": 0.24,
+     "digits": 2
+    },
+    {
+     "what": "false-pass rate of a mirror, percent, 95 percent limit",
+     "file": "cross_checks.json",
+     "path": "mirrors_with_equal_cuts/false_pass_rate_below_percent",
+     "value": 9.8,
+     "digits": 1
+    },
+    {
+     "what": "new spectra within 155 minutes of a used one",
+     "file": "cross_checks.json",
+     "path": "new_spectra/within_155_minutes",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "tier": "B · E1 · [PHYS]",
+   "status": "rule fixed first, but not blind: the same test had been run on used spectra of the same campaigns",
+   "claim": "The strength of these lines agrees within about 40 percent in every campaign, from 49 to 127 degrees of phase, with a scattering model that uses published clouds and has no fitted number.",
+   "numbers": [
+    {
+     "what": "campaigns inside 0.7 to 1.4 of the model, new ESPaDOnS spectra",
+     "file": "fresh.json",
+     "path": "score/L4_inside",
+     "value": 6
+    },
+    {
+     "what": "campaigns",
+     "file": "fresh.json",
+     "path": "score/L4_campaigns",
+     "value": 6
+    },
+    {
+     "what": "ratio data over model, campaign MJD 54800",
+     "file": "fresh.json",
+     "path": "score/L4_ratio/54800",
+     "value": 0.8,
+     "digits": 2
+    },
+    {
+     "what": "ratio data over model, campaign MJD 55600",
+     "file": "fresh.json",
+     "path": "score/L4_ratio/55600",
+     "value": 0.94,
+     "digits": 2
+    },
+    {
+     "what": "ratio data over model, campaign MJD 56600",
+     "file": "fresh.json",
+     "path": "score/L4_ratio/56600",
+     "value": 1.07,
+     "digits": 2
+    },
+    {
+     "what": "ratio data over model, campaign MJD 56700",
+     "file": "fresh.json",
+     "path": "score/L4_ratio/56700",
+     "value": 0.99,
+     "digits": 2
+    },
+    {
+     "what": "ratio data over model, campaign MJD 57100",
+     "file": "fresh.json",
+     "path": "score/L4_ratio/57100",
+     "value": 0.87,
+     "digits": 2
+    },
+    {
+     "what": "ratio data over model, campaign MJD 57400",
+     "file": "fresh.json",
+     "path": "score/L4_ratio/57400",
+     "value": 0.9,
+     "digits": 2
+    },
+    {
+     "what": "HARPS 2009, frozen run",
+     "file": "harps.json",
+     "path": "score/P4_ratio_54984",
+     "value": 1.08,
+     "digits": 2
+    },
+    {
+     "what": "HARPS 2011, frozen run",
+     "file": "harps.json",
+     "path": "score/P4_ratio_55599",
+     "value": 0.82,
+     "digits": 2
+    },
+    {
+     "what": "HARPS 2009, later run with the blue light restored",
+     "file": "harps_later.json",
+     "path": "score/P4_ratio_54984",
+     "value": 1.36,
+     "digits": 2
+    },
+    {
+     "what": "HARPS 2011, later run",
+     "file": "harps_later.json",
+     "path": "score/P4_ratio_55599",
+     "value": 1.02,
+     "digits": 2
+    },
+    {
+     "what": "model strength at 103 degrees, percent (ESPRESSO shows the median under C1)",
+     "file": "model_curve.json",
+     "path": "nominal/3/even",
+     "value": 2.31,
+     "digits": 2
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "tier": "B · E1 · [PHYS]",
+   "status": "after the fact, model dependent, not proven",
+   "claim": "Sunlight that crossed the clouds, scattered in the dense air below 47.5 km and came back can explain half or more of the filling that the model does not make above that height. A glow with a colour can do the same, so this is consistent and not proven, and fluorescence is not limited in a useful way.",
+   "numbers": [
+    {
+     "what": "sums of spectra",
+     "file": "budget.json",
+     "path": "score/stacks",
+     "value": 7
+    },
+    {
+     "what": "share of the measured filling that the model gives, lowest",
+     "file": "budget.json",
+     "path": "score/model_over_measured_fill/nominal/0",
+     "value": 0.67,
+     "digits": 2
+    },
+    {
+     "what": "highest",
+     "file": "budget.json",
+     "path": "score/model_over_measured_fill/nominal/1",
+     "value": 0.91,
+     "digits": 2
+    },
+    {
+     "what": "the same with nothing below, lowest",
+     "file": "budget.json",
+     "path": "score/model_over_measured_fill/black_below_clouds/0",
+     "value": 0.31,
+     "digits": 2
+    },
+    {
+     "what": "highest (2)",
+     "file": "budget.json",
+     "path": "score/model_over_measured_fill/black_below_clouds/1",
+     "value": 0.41,
+     "digits": 2
+    },
+    {
+     "what": "share of the rest that light from below explains, lowest",
+     "file": "cross_checks.json",
+     "path": "light_from_below_in_the_model/share_of_what_is_not_made_above/0",
+     "value": 0.52,
+     "digits": 2
+    },
+    {
+     "what": "highest (7)",
+     "file": "cross_checks.json",
+     "path": "light_from_below_in_the_model/share_of_what_is_not_made_above/1",
+     "value": 0.84,
+     "digits": 2
+    },
+    {
+     "what": "gain in chi squared, glow without colour, lowest",
+     "file": "budget.json",
+     "path": "score/chi_gain_min",
+     "value": 381.0,
+     "digits": 0
+    },
+    {
+     "what": "highest (3)",
+     "file": "budget.json",
+     "path": "score/chi_gain_max",
+     "value": 1493.0,
+     "digits": 0
+    },
+    {
+     "what": "gain, glow cubic in wavelength, lowest",
+     "file": "budget.json",
+     "path": "score/coloured_glow/chi_gain_cubic/0",
+     "value": -14.0,
+     "digits": 0
+    },
+    {
+     "what": "highest (4)",
+     "file": "budget.json",
+     "path": "score/coloured_glow/chi_gain_cubic/1",
+     "value": 68.0,
+     "digits": 0
+    },
+    {
+     "what": "gain, free glow in every window, lowest",
+     "file": "budget.json",
+     "path": "score/coloured_glow/chi_gain_window/0",
+     "value": 8.0,
+     "digits": 0
+    },
+    {
+     "what": "highest (5)",
+     "file": "budget.json",
+     "path": "score/coloured_glow/chi_gain_window/1",
+     "value": 27.0,
+     "digits": 0
+    },
+    {
+     "what": "tests with nothing below, free glow, highest",
+     "file": "budget.json",
+     "path": "score/control_ranges/window/nothing_below/1",
+     "value": -38.0,
+     "digits": 0
+    },
+    {
+     "what": "tests with light from below, free glow, lowest",
+     "file": "budget.json",
+     "path": "score/control_ranges/window/light_from_below/0",
+     "value": 42.0,
+     "digits": 0
+    },
+    {
+     "what": "tests with a coloured glow",
+     "file": "budget.json",
+     "path": "score/control_coloured_truth_without/runs",
+     "value": 12
+    },
+    {
+     "what": "of these judged wrongly by the first statistic",
+     "file": "budget.json",
+     "path": "score/control_coloured_truth_without/wrong_with_constant_glow",
+     "value": 10
+    },
+    {
+     "what": "glow allowed if nothing returns from below, percent, lowest",
+     "file": "budget.json",
+     "path": "score/coloured_glow/glow_percent_if_nothing_below/0",
+     "value": 2.1,
+     "digits": 1
+    },
+    {
+     "what": "highest (6)",
+     "file": "budget.json",
+     "path": "score/coloured_glow/glow_percent_if_nothing_below/1",
+     "value": 6.3,
+     "digits": 1
+    },
+    {
+     "what": "glow allowed next to light from below, percent, highest",
+     "file": "budget.json",
+     "path": "ESPRESSO 58364 B/glow/cubic/percent_at/nominal/5400",
+     "value": 3.5,
+     "digits": 1
+    },
+    {
+     "what": "Moon (HARPS) against Vesta (ESPRESSO), flat percent, fibre L",
+     "file": "budget.json",
+     "path": "score/mirror_choice/L/moon_against_vesta",
+     "value": 0.39,
+     "digits": 2
+    },
+    {
+     "what": "fibre R",
+     "file": "budget.json",
+     "path": "score/mirror_choice/R/moon_against_vesta",
+     "value": 0.56,
+     "digits": 2
+    },
+    {
+     "what": "fall of the filling from 49 to 126 degrees, factor (ESPaDOnS)",
+     "file": "cross_checks.json",
+     "path": "fall_from_first_to_last/fill",
+     "value": 4.6,
+     "digits": 1
+    },
+    {
+     "what": "model",
+     "file": "cross_checks.json",
+     "path": "fall_from_first_to_last/model_fill",
+     "value": 3.0,
+     "digits": 1
+    },
+    {
+     "what": "model with nothing below",
+     "file": "cross_checks.json",
+     "path": "fall_from_first_to_last/model_fill_nothing_below",
+     "value": 2.7,
+     "digits": 1
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "tier": "B · E1 · [NULL]",
+   "status": "upper limit",
+   "claim": "The two vibrational Raman ghosts of CO2 (1285 and 1388 cm-1) are not seen. The 95 percent limit is about three times the strength that our model expects.",
+   "numbers": [
+    {
+     "what": "95 percent limit, percent of the light",
+     "file": "dyad.json",
+     "path": "fits/all32 both blur0/upper95",
+     "value": 0.043,
+     "digits": 3
+    },
+    {
+     "what": "expected, percent",
+     "file": "dyad.json",
+     "path": "expected_percent",
+     "value": 0.013,
+     "digits": 3
+    },
+    {
+     "what": "limit over expectation",
+     "file": "dyad.json",
+     "path": "limit_over_expected",
+     "value": 3.3,
+     "digits": 1
+    },
+    {
+     "what": "measured, percent, after taking out the mean of the wrong shifts",
+     "file": "dyad.json",
+     "path": "share_minus_null_mean",
+     "value": -0.017,
+     "digits": 3
+    },
+    {
+     "what": "measured in units of the empirical error",
+     "file": "dyad.json",
+     "path": "fits/all32 both blur0/sigma",
+     "value": -0.7,
+     "digits": 1
+    },
+    {
+     "what": "limit if the ghosts are blurred by 2 cm-1",
+     "file": "dyad.json",
+     "path": "fits/all32 both blur2/upper95",
+     "value": 0.16,
+     "digits": 2
+    },
+    {
+     "what": "0.1 percent put in, percent got back",
+     "file": "dyad.json",
+     "path": "fits/all32 both blur0/got_back",
+     "value": 0.097,
+     "digits": 3
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "tier": "B · E1 · [PHYS]",
+   "status": "measurement with a wide error; replaces the 215 +/- 14 K of the first report",
+   "claim": "The rotational temperature of the CO2 lies between 194 and 371 K (68 percent range over all data sets and fair choices in the analysis; the five data sets have a median of 241 K).",
+   "numbers": [
+    {
+     "what": "median of five data sets, K",
+     "file": "temperature.json",
+     "path": "score/baseline_median",
+     "value": 241.0,
+     "digits": 0
+    },
+    {
+     "what": "spread between them, K",
+     "file": "temperature.json",
+     "path": "score/baseline_sd",
+     "value": 37.0,
+     "digits": 0
+    },
+    {
+     "what": "median of all choices, K",
+     "file": "temperature.json",
+     "path": "score/pooled_median",
+     "value": 260.0,
+     "digits": 0
+    },
+    {
+     "what": "16 percent point over 45 choices, K",
+     "file": "temperature.json",
+     "path": "score/pooled_16",
+     "value": 194.0,
+     "digits": 0
+    },
+    {
+     "what": "84 percent point, K",
+     "file": "temperature.json",
+     "path": "score/pooled_84",
+     "value": 371.0,
+     "digits": 0
+    }
+   ]
+  }
+ ],
+ "frozen_tests": [
+  {
+   "test": "HARPS P1, frozen",
+   "needed": "4 of 4 stacks",
+   "got": "3 of 3 with light; the fourth fibre was dark",
+   "met": false,
+   "numbers": [
+    {
+     "what": "stacks that pass",
+     "file": "harps.json",
+     "path": "score/P1_stacks_pass",
+     "value": 3
+    },
+    {
+     "what": "stacks with light",
+     "file": "harps.json",
+     "path": "score/P1_stacks_with_light",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "test": "HARPS P2 first half, frozen",
+   "needed": "80 percent of single spectra exactly at 1.00",
+   "got": "39 of 53",
+   "met": false,
+   "numbers": [
+    {
+     "what": "at 1.00",
+     "file": "harps.json",
+     "path": "score/P2_at_1",
+     "value": 39
+    },
+    {
+     "what": "usable",
+     "file": "harps.json",
+     "path": "score/P2_usable",
+     "value": 53
+    }
+   ]
+  },
+  {
+   "test": "HARPS P2 second half, frozen",
+   "needed": "90 percent beat all rivals",
+   "got": "53 of 53",
+   "met": true,
+   "numbers": [
+    {
+     "what": "beat all rivals",
+     "file": "harps.json",
+     "path": "score/P2_beats_all_rivals",
+     "value": 53
+    }
+   ]
+  },
+  {
+   "test": "HARPS P3, frozen",
+   "needed": "no Moon spectrum passes",
+   "got": "0 of 18",
+   "met": true,
+   "numbers": [
+    {
+     "what": "pass",
+     "file": "harps.json",
+     "path": "score/P3_moon_pass",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "test": "HARPS, same frozen scan with the blue light restored (later)",
+   "needed": "not a frozen test",
+   "got": "2 of 3 stacks at 1.00, 26 of 53 spectra",
+   "met": false,
+   "numbers": [
+    {
+     "what": "stacks that pass",
+     "file": "harps_later.json",
+     "path": "score/P1_stacks_pass",
+     "value": 2
+    },
+    {
+     "what": "at 1.00",
+     "file": "harps_later.json",
+     "path": "score/P2_at_1",
+     "value": 26
+    }
+   ]
+  },
+  {
+   "test": "first ESPaDOnS test (R6), frozen by the earlier run",
+   "needed": "6 of 7 campaigns",
+   "got": "failed, 2 of 18 spectra: daylight sky was not in the model",
+   "met": false,
+   "numbers": []
+  },
+  {
+   "test": "corrected ESPaDOnS test (R6b), first half, frozen by the earlier run",
+   "needed": "80 percent at 1.00",
+   "got": "16 of 18",
+   "met": true,
+   "numbers": [
+    {
+     "what": "usable",
+     "file": "frozen.json",
+     "path": "score/espadons_B_usable",
+     "value": 18
+    },
+    {
+     "what": "at 1.00",
+     "file": "frozen.json",
+     "path": "score/espadons_B_at_1",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "test": "corrected ESPaDOnS test (R6b), second half, as worded",
+   "needed": "even comb beats the odd comb by more than 25 in 80 percent",
+   "got": "14 of 18 (78 percent). The frozen code used a comb of all levels by mistake; with that one it is 17 of 18",
+   "met": false,
+   "numbers": [
+    {
+     "what": "beats the true odd comb",
+     "file": "frozen.json",
+     "path": "score/espadons_B_odd",
+     "value": 14
+    },
+    {
+     "what": "beats the all-J comb",
+     "file": "frozen.json",
+     "path": "score/espadons_B_allJ",
+     "value": 17
+    }
+   ]
+  },
+  {
+   "test": "Titan control (C1 of the first plan), frozen by the earlier run",
+   "needed": "more filling in the blue",
+   "got": "failed as written: the filling grows toward the red. No record of the follow-up test. Titan is not used here",
+   "met": false,
+   "numbers": []
+  },
+  {
+   "test": "ESPRESSO spacing scan (R1), frozen by the earlier run",
+   "needed": "90 percent at 1.00",
+   "got": "32 of 32",
+   "met": true,
+   "numbers": [
+    {
+     "what": "at 1.00",
+     "file": "frozen.json",
+     "path": "score/espresso_at_1",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "test": "ESPRESSO against the smooth envelope (R2)",
+   "needed": "better by more than 25 in 90 percent",
+   "got": "32 of 32",
+   "met": true,
+   "numbers": [
+    {
+     "what": "pass",
+     "file": "frozen.json",
+     "path": "score/espresso_beats_envelope",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "test": "ESPRESSO against odd J (R3)",
+   "needed": "better by more than 25 in 90 percent",
+   "got": "32 of 32, with the all-J comb of the frozen code and with a true odd comb",
+   "met": true,
+   "numbers": [
+    {
+     "what": "smallest margin, all-J comb",
+     "file": "frozen.json",
+     "path": "score/min_allJ",
+     "value": 75.0,
+     "digits": 0
+    },
+    {
+     "what": "smallest margin, true odd comb",
+     "file": "frozen.json",
+     "path": "score/min_true_odd",
+     "value": 373.0,
+     "digits": 0
+    }
+   ]
+  },
+  {
+   "test": "ESPRESSO mirrors (R4)",
+   "needed": "at most 1 of 11 passes; comb below 0.6 percent",
+   "got": "0 of 11; largest 0.23 percent",
+   "met": true,
+   "numbers": [
+    {
+     "what": "pass",
+     "file": "frozen.json",
+     "path": "score/mirrors_pass",
+     "value": 0
+    },
+    {
+     "what": "largest comb",
+     "file": "frozen.json",
+     "path": "score/mirrors_max_comb",
+     "value": 0.23,
+     "digits": 2
+    }
+   ]
+  },
+  {
+   "test": "ESPRESSO colour of the comb (R5)",
+   "needed": "blue over red between 1.5 and 3.5; the rule does not say how to treat single spectra",
+   "got": "median 1.61; 28 of 32 inside, lowest 1.46",
+   "met": true,
+   "numbers": [
+    {
+     "what": "median",
+     "file": "cross_checks.json",
+     "path": "colour_rule_R5/median",
+     "value": 1.61,
+     "digits": 2
+    },
+    {
+     "what": "inside",
+     "file": "cross_checks.json",
+     "path": "colour_rule_R5/inside_1p5_to_3p5",
+     "value": 28
+    },
+    {
+     "what": "lowest",
+     "file": "cross_checks.json",
+     "path": "colour_rule_R5/lowest",
+     "value": 1.46,
+     "digits": 2
+    }
+   ]
+  },
+  {
+   "test": "line scan on new spectra, L1 to L3",
+   "needed": "90 percent pass; odd J within 3 sigma in 90 percent; no Vesta passes",
+   "got": "22 of 22; 22 of 22; 0 of 10",
+   "met": true,
+   "numbers": [
+    {
+     "what": "pass",
+     "file": "fresh.json",
+     "path": "score/L1_pass",
+     "value": 22
+    },
+    {
+     "what": "odd J within 3 sigma",
+     "file": "fresh.json",
+     "path": "score/L2_odd_within_3sigma",
+     "value": 22
+    },
+    {
+     "what": "Vesta that pass",
+     "file": "fresh.json",
+     "path": "score/L3_vesta_pass",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "test": "HARPS P4, frozen",
+   "needed": "strength 0.6 to 1.5 times the model on each night",
+   "got": "1.08 and 0.82",
+   "met": true,
+   "numbers": [
+    {
+     "what": "2009",
+     "file": "harps.json",
+     "path": "score/P4_ratio_54984",
+     "value": 1.08,
+     "digits": 2
+    },
+    {
+     "what": "2011",
+     "file": "harps.json",
+     "path": "score/P4_ratio_55599",
+     "value": 0.82,
+     "digits": 2
+    }
+   ]
+  },
+  {
+   "test": "line scan on new spectra, L4 (not blind)",
+   "needed": "strength 0.7 to 1.4 times the model in all campaigns but one",
+   "got": "6 of 6",
+   "met": true,
+   "numbers": [
+    {
+     "what": "inside",
+     "file": "fresh.json",
+     "path": "score/L4_inside",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "test": "line scan on new spectra, L1 for 2025",
+   "needed": "90 percent of 8 or more spectra",
+   "got": "not testable: the archive refuses the 16 files (not public)",
+   "met": null,
+   "numbers": [
+    {
+     "what": "usable 2025 spectra",
+     "file": "fresh.json",
+     "path": "score/L1_2025_usable",
+     "value": 0
+    }
+   ]
+  }
+ ],
+ "verify": "python verify.py",
+ "internal_review": "A separate AI agent tried to break the bundle on 2026-12-23. C1 held. C2, C3 and C4 were corrected after it. See RED_TEAM_AUDIT.md.",
+ "external_audit": "pending",
+ "submitted_or_posted": false
+}

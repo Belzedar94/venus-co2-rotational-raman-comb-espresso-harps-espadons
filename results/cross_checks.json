@@ -1,0 +1,122 @@
+{
+ "new_spectra": {
+  "n": 22,
+  "minutes_to_nearest_used_median": 33.988968001795,
+  "minutes_max": 1265.7068640051875,
+  "within_155_minutes": 20
+ },
+ "mirrors_with_equal_cuts": {
+  "espresso": 11,
+  "espadons_vesta": 10,
+  "moon": 8,
+  "total": 29,
+  "passed": 0,
+  "false_pass_rate_below_percent": 9.81446276772957
+ },
+ "colour_rule_R5": {
+  "spectra": 32,
+  "inside_1p5_to_3p5": 28,
+  "median": 1.6146644808575792,
+  "lowest": 1.4646134191205722,
+  "highest": 2.488386844808403
+ },
+ "light_from_below_in_the_model": {
+  "share_of_total_filling": [
+   0.35739912387483286,
+   0.4992054077321795
+  ],
+  "share_of_what_is_not_made_above": [
+   0.520537704391097,
+   0.843941118655248
+  ]
+ },
+ "phase": [
+  {
+   "campaign": 57400,
+   "spectra": 10,
+   "phase": 49.240714923949795,
+   "sky": [
+    6.03034193169271,
+    18.53379929567101
+   ],
+   "fill": 10.63901505810006,
+   "fill_sd": 2.1550182235362536,
+   "model_fill": 7.731127859709792,
+   "model_fill_nothing_below": 3.454069509899148
+  },
+  {
+   "campaign": 57100,
+   "spectra": 11,
+   "phase": 54.41269897785172,
+   "sky": [
+    5.3877121508243855,
+    24.861004019268744
+   ],
+   "fill": 10.190892716764601,
+   "fill_sd": 1.329115127884179,
+   "model_fill": 7.621493730203086,
+   "model_fill_nothing_below": 3.4075659031577823
+  },
+  {
+   "campaign": 55600,
+   "spectra": 9,
+   "phase": 68.52681462076053,
+   "sky": [
+    7.591531899265236,
+    19.285472204635944
+   ],
+   "fill": 9.16373096882671,
+   "fill_sd": 0.5382133467087747,
+   "model_fill": 7.1680729063010125,
+   "model_fill_nothing_below": 3.21523798686053
+  },
+  {
+   "campaign": 56700,
+   "spectra": 7,
+   "phase": 76.60408267071476,
+   "sky": [
+    6.506833446424569,
+    23.317867992654886
+   ],
+   "fill": 9.366249300682151,
+   "fill_sd": 1.3938217035691827,
+   "model_fill": 6.742130290320254,
+   "model_fill_nothing_below": 3.0430253073684805
+  },
+  {
+   "campaign": 54800,
+   "spectra": 8,
+   "phase": 112.99736243358248,
+   "sky": [
+    6.717163851253191,
+    21.446814807633594
+   ],
+   "fill": 4.591408468374272,
+   "fill_sd": 0.8575665182229223,
+   "model_fill": 3.7866074461243677,
+   "model_fill_nothing_below": 1.9004189888849268
+  },
+  {
+   "campaign": 56600,
+   "spectra": 10,
+   "phase": 125.65560163584531,
+   "sky": [
+    -5.074125602029678,
+    -4.512328188523365
+   ],
+   "fill": 2.292477412763362,
+   "fill_sd": 0.267763963180653,
+   "model_fill": 2.5895029186208807,
+   "model_fill_nothing_below": 1.2640025559402062
+  }
+ ],
+ "fall_from_first_to_last": {
+  "fill": 4.640837462069363,
+  "model_fill": 2.9855644510442345,
+  "model_fill_nothing_below": 2.7326444030248807
+ },
+ "fill_over_model": [
+  0.8852963231971529,
+  1.3892121476989805
+ ]
+}
